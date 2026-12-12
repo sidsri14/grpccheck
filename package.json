@@ -1,0 +1,32 @@
+{
+  "name": "grpccheck",
+  "version": "0.1.0",
+  "description": "Audit gRPC services for common exposures: plaintext h2c, reflection left on, missing auth interceptors, oversized messages",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "grpccheck": "bin/grpccheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "grpc",
+    "protobuf",
+    "security",
+    "audit",
+    "api",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}

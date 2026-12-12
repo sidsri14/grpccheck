@@ -1,0 +1,5 @@
+credentials = grpc.ssl_server_credentials([(key, cert)])
+server = grpc.server(futures.ThreadPoolExecutor(), options=[("grpc.max_receive_message_length", 8 * 1024 * 1024)])
+server.add_secure_port("0.0.0.0:443", credentials)
+interceptor = AuthInterceptor()
+server.add_generic_rpc_handlers((svc,))
